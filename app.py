@@ -295,9 +295,14 @@ with tab1:
         if val >= 25: return "color:#0C447C; font-weight:500"
         return "color:#27500A"
 
-    styled = df_display.style \
-        .applymap(color_tier,   subset=["risk_tier"]) \
-        .applymap(color_score,  subset=["risk_score"])
+    try:
+        styled = df_display.style \
+            .map(color_tier,   subset=["risk_tier"]) \
+            .map(color_score,  subset=["risk_score"])
+    except AttributeError:
+        styled = df_display.style \
+            .applymap(color_tier,   subset=["risk_tier"]) \
+            .applymap(color_score,  subset=["risk_score"])
 
     st.dataframe(styled, use_container_width=True, hide_index=True,
         column_config={
@@ -481,7 +486,11 @@ with tab3:
             if val >= 20: return "color:#791F1F; font-weight:700"
             if val >= 10: return "color:#633806; font-weight:600"
             return "color:#0C447C"
-        st.dataframe(sig_df.style.applymap(color_pts, subset=["Points"]),
+        try:
+            sig_styled = sig_df.style.map(color_pts, subset=["Points"])
+        except AttributeError:
+            sig_styled = sig_df.style.applymap(color_pts, subset=["Points"])
+        st.dataframe(sig_styled,
                      use_container_width=True, hide_index=True)
     else:
         st.success("No risk signals detected for this user.")
