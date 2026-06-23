@@ -1,0 +1,741 @@
+timestamp,username,department,role,action,resource,ip_address,data_mb,success
+2026-06-01 11:15:08,hank.wilson,Engineering,DevOps,AFTER_HOURS_LOGIN,/data/engineering/doc_6518.pdf,10.0.1.36,32,true
+2026-06-01 16:11:13,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_5192.xlsx,10.0.2.40,14,true
+2026-06-01 16:55:34,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_2023.pdf,10.0.3.1,46,true
+2026-06-01 16:58:25,grace.taylor,Legal,Counsel,LOGIN_SUCCESS,/data/legal/doc_4887.pdf,10.0.5.14,19,true
+2026-06-01 16:59:11,jack.kumar,Sales,Sales Director,LOGOUT,/data/sales/doc_9110.pdf,10.0.4.21,43,true
+2026-06-01 17:10:11,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_5546.pdf,10.0.0.45,357,true
+2026-06-01 17:36:27,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_1123.pdf,10.0.5.48,3743,true
+2026-06-01 18:03:52,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_7324.xlsx,10.0.2.37,7,true
+2026-06-01 18:33:00,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_1681.pdf,10.0.0.8,30,false
+2026-06-01 18:57:20,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_5416.pdf,10.0.2.13,34,true
+2026-06-01 20:22:45,carol.white,HR,HR Manager,FILE_WRITE,/data/hr/doc_4288.pdf,10.0.0.50,3,true
+2026-06-01 20:47:17,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_5177.xlsx,10.0.3.40,8,true
+2026-06-01 21:11:23,carol.white,HR,HR Manager,LOGIN_SUCCESS,/data/hr/doc_6555.pdf,10.0.2.38,22,true
+2026-06-01 22:44:07,hank.wilson,Engineering,DevOps,CONFIG_CHANGE,/data/engineering/doc_8215.pdf,10.0.5.34,24,true
+2026-06-01 23:28:35,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_6136.pdf,10.0.4.45,1619,true
+2026-06-01 23:58:59,hank.wilson,Engineering,DevOps,CONFIG_CHANGE,/data/engineering/doc_6976.pdf,185.220.2.65,24,true
+2026-06-02 00:19:52,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_7922.pdf,10.0.5.35,1780,true
+2026-06-02 00:24:52,grace.taylor,Legal,Counsel,FILE_READ,/data/legal/doc_1557.pdf,10.0.0.50,10,true
+2026-06-02 00:43:39,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_8434.pdf,10.0.5.39,28,true
+2026-06-02 01:24:21,alice.chen,Engineering,Senior Dev,EMAIL_SEND,/data/engineering/doc_4289.pdf,10.0.4.26,8,true
+2026-06-02 01:32:05,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_4410.xlsx,10.0.1.21,23,true
+2026-06-02 02:27:07,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_7058.xlsx,10.0.3.6,42,true
+2026-06-02 02:29:29,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_7003.pdf,10.0.0.14,28,true
+2026-06-02 02:35:52,eve.nguyen,Sales,Account Exec,LOGOUT,/data/sales/doc_5032.pdf,10.0.1.26,46,true
+2026-06-02 02:36:43,alice.chen,Engineering,Senior Dev,EMAIL_SEND,/data/engineering/doc_1196.pdf,10.0.2.41,34,true
+2026-06-02 02:48:55,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_7866.xlsx,10.0.5.26,18,true
+2026-06-02 06:58:41,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_6418.pdf,10.0.5.23,44,true
+2026-06-02 07:02:50,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_2340.pdf,10.0.4.36,44,false
+2026-06-02 07:09:35,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_6649.pdf,10.0.4.14,4863,true
+2026-06-02 07:41:07,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_4998.pdf,10.0.1.48,50,false
+2026-06-02 08:30:11,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_7170.pdf,10.0.2.41,10,true
+2026-06-02 09:52:17,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_5407.pdf,10.0.4.39,1357,true
+2026-06-02 10:55:19,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_2683.pdf,10.0.4.5,7316,true
+2026-06-02 16:03:57,frank.brown,IT,SysAdmin,LOGOUT,/data/it/doc_7661.pdf,10.0.2.44,35,true
+2026-06-02 17:10:47,iris.lee,Finance,CFO,EMAIL_SEND,/data/finance/doc_2834.xlsx,10.0.1.32,27,true
+2026-06-02 17:41:41,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_2134.pdf,10.0.0.1,5364,true
+2026-06-02 17:51:21,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_1824.pdf,10.0.1.17,19,true
+2026-06-02 18:37:01,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_5349.pdf,10.0.4.25,14,true
+2026-06-02 18:44:20,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_4793.xlsx,10.0.4.44,1474,true
+2026-06-02 19:07:41,eve.nguyen,Sales,Account Exec,LOGOUT,/data/sales/doc_6212.pdf,10.0.0.33,11,true
+2026-06-02 19:42:18,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_6440.pdf,10.0.0.33,47,true
+2026-06-02 19:43:22,hank.wilson,Engineering,DevOps,AFTER_HOURS_LOGIN,/data/engineering/doc_6726.pdf,91.108.192.18,1,true
+2026-06-02 20:04:03,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_7533.pdf,10.0.1.3,25,true
+2026-06-02 22:28:29,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_5297.pdf,10.0.5.1,5722,true
+2026-06-02 22:30:56,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_5107.pdf,10.0.1.28,3418,true
+2026-06-02 22:40:34,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_9170.pdf,10.0.2.26,5,true
+2026-06-02 23:08:47,alice.chen,Engineering,Senior Dev,EMAIL_SEND,/data/engineering/doc_3464.pdf,10.0.4.50,45,true
+2026-06-02 23:22:08,alice.chen,Engineering,Senior Dev,LOGOUT,/data/engineering/doc_8237.pdf,10.0.5.11,13,true
+2026-06-02 23:37:37,hank.wilson,Engineering,DevOps,DB_EXPORT,/data/engineering/doc_4869.pdf,10.0.2.40,7179,true
+2026-06-02 23:37:43,karen.scott,IT,Security Analyst,DB_QUERY,/data/it/doc_4409.pdf,10.0.1.5,1,true
+2026-06-02 23:50:33,iris.lee,Finance,CFO,DB_QUERY,/data/finance/doc_2386.xlsx,10.0.5.11,21,true
+2026-06-03 00:13:42,iris.lee,Finance,CFO,LOGOUT,/data/finance/doc_1209.xlsx,10.0.3.12,26,true
+2026-06-03 00:51:54,eve.nguyen,Sales,Account Exec,LOGIN_SUCCESS,/data/sales/doc_6911.pdf,10.0.1.6,33,true
+2026-06-03 01:32:25,carol.white,HR,HR Manager,TOKEN_REFRESH,/data/hr/doc_3512.pdf,10.0.5.38,35,true
+2026-06-03 01:40:13,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_9441.pdf,10.0.1.3,42,true
+2026-06-03 02:43:23,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_6219.pdf,10.0.5.9,514,true
+2026-06-03 06:04:56,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_8333.pdf,10.0.2.33,2373,true
+2026-06-03 06:13:31,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_1351.pdf,10.0.5.35,33,false
+2026-06-03 06:46:51,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_8061.pdf,10.0.2.2,526,true
+2026-06-03 08:18:26,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_4414.pdf,10.0.0.27,4234,true
+2026-06-03 09:15:34,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_3301.pdf,10.0.3.11,41,true
+2026-06-03 09:38:09,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_6031.pdf,10.0.2.30,3273,true
+2026-06-03 11:58:42,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_9681.pdf,10.0.4.42,7337,true
+2026-06-03 17:25:15,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_4263.pdf,10.0.2.31,4699,true
+2026-06-03 18:08:24,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_2870.pdf,10.0.1.2,1466,true
+2026-06-03 18:16:43,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_7396.xlsx,10.0.0.24,251,true
+2026-06-03 18:20:10,iris.lee,Finance,CFO,FILE_WRITE,/data/finance/doc_6249.xlsx,10.0.3.18,28,true
+2026-06-03 18:30:59,frank.brown,IT,SysAdmin,POLICY_CHECK,/data/it/doc_1921.pdf,10.0.5.44,44,true
+2026-06-03 19:37:59,bob.martin,Finance,Accountant,CONFIG_VIEW,/data/finance/doc_9029.xlsx,10.0.3.48,17,true
+2026-06-03 20:37:02,alice.chen,Engineering,Senior Dev,FILE_READ,/data/engineering/doc_7049.pdf,10.0.3.20,3,true
+2026-06-03 21:01:17,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_2225.pdf,10.0.1.14,33,true
+2026-06-03 21:11:03,carol.white,HR,HR Manager,DB_QUERY,/data/hr/doc_8712.pdf,10.0.0.6,46,true
+2026-06-03 21:41:10,hank.wilson,Engineering,DevOps,AFTER_HOURS_LOGIN,/data/engineering/doc_9037.pdf,10.0.5.33,35,true
+2026-06-03 21:42:28,jack.kumar,Sales,Sales Director,CONFIG_VIEW,/data/sales/doc_7167.pdf,10.0.5.16,16,true
+2026-06-03 22:14:55,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_7445.pdf,10.0.3.25,4034,true
+2026-06-03 22:18:02,jack.kumar,Sales,Sales Director,LOGIN_SUCCESS,/data/sales/doc_4654.pdf,10.0.1.19,19,true
+2026-06-03 23:09:29,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_5631.pdf,10.0.2.34,33,true
+2026-06-03 23:50:09,frank.brown,IT,SysAdmin,LOGIN_SUCCESS,/data/it/doc_4457.pdf,10.0.0.34,10,true
+2026-06-04 00:02:48,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_3728.xlsx,10.0.5.25,32,true
+2026-06-04 00:08:04,eve.nguyen,Sales,Account Exec,LOGOUT,/data/sales/doc_3308.pdf,10.0.5.43,4,true
+2026-06-04 00:11:44,grace.taylor,Legal,Counsel,FILE_WRITE,/data/legal/doc_7561.pdf,10.0.1.27,17,true
+2026-06-04 00:43:49,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_4618.pdf,10.0.5.30,3443,true
+2026-06-04 00:47:43,alice.chen,Engineering,Senior Dev,TOKEN_REFRESH,/data/engineering/doc_3243.pdf,10.0.5.9,7,true
+2026-06-04 01:00:27,bob.martin,Finance,Accountant,CONFIG_VIEW,/data/finance/doc_2747.xlsx,10.0.3.30,5,true
+2026-06-04 01:32:42,karen.scott,IT,Security Analyst,FILE_WRITE,/data/it/doc_7998.pdf,10.0.1.1,21,true
+2026-06-04 01:44:01,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_3125.xlsx,10.0.4.6,147,true
+2026-06-04 02:10:28,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_3006.pdf,194.165.194.77,44,true
+2026-06-04 02:21:05,karen.scott,IT,Security Analyst,FILE_WRITE,/data/it/doc_3595.pdf,10.0.3.17,41,true
+2026-06-04 02:37:42,karen.scott,IT,Security Analyst,LOGOUT,/data/it/doc_1156.pdf,10.0.0.13,49,true
+2026-06-04 06:05:42,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_4312.pdf,10.0.0.6,30,true
+2026-06-04 06:12:26,hank.wilson,Engineering,DevOps,DB_EXPORT,/data/engineering/doc_6758.pdf,10.0.5.45,7180,true
+2026-06-04 08:04:04,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_5409.pdf,10.0.0.47,1146,true
+2026-06-04 16:08:37,carol.white,HR,HR Manager,FILE_WRITE,/data/hr/doc_4615.pdf,10.0.1.9,47,true
+2026-06-04 16:13:49,eve.nguyen,Sales,Account Exec,DB_QUERY,/data/sales/doc_6176.pdf,10.0.3.47,28,true
+2026-06-04 16:56:20,eve.nguyen,Sales,Account Exec,DB_QUERY,/data/sales/doc_4561.pdf,10.0.4.11,20,true
+2026-06-04 18:22:06,jack.kumar,Sales,Sales Director,POLICY_CHECK,/data/sales/doc_4747.pdf,10.0.0.15,49,true
+2026-06-04 19:05:48,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_8944.pdf,10.0.4.44,38,true
+2026-06-04 19:50:44,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_5849.pdf,10.0.4.21,4783,true
+2026-06-04 20:05:56,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_3363.pdf,10.0.2.32,1061,true
+2026-06-04 21:01:38,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_3508.pdf,10.0.0.23,7336,true
+2026-06-04 21:17:33,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_4599.xlsx,10.0.0.3,548,true
+2026-06-04 22:06:07,alice.chen,Engineering,Senior Dev,LOGOUT,/data/engineering/doc_3910.pdf,10.0.2.12,9,true
+2026-06-04 22:34:58,iris.lee,Finance,CFO,LOGOUT,/data/finance/doc_6151.xlsx,10.0.1.2,47,true
+2026-06-04 22:45:59,eve.nguyen,Sales,Account Exec,EMAIL_SEND,/data/sales/doc_4993.pdf,10.0.3.23,12,true
+2026-06-04 22:47:01,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_8234.xlsx,10.0.3.49,18,true
+2026-06-04 22:50:04,jack.kumar,Sales,Sales Director,POLICY_CHECK,/data/sales/doc_3361.pdf,10.0.0.13,46,true
+2026-06-04 22:51:19,eve.nguyen,Sales,Account Exec,LOGIN_SUCCESS,/data/sales/doc_2091.pdf,10.0.2.17,4,true
+2026-06-04 22:58:58,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_3631.pdf,10.0.5.46,40,true
+2026-06-04 23:07:03,eve.nguyen,Sales,Account Exec,EMAIL_SEND,/data/sales/doc_2256.pdf,10.0.2.11,25,true
+2026-06-04 23:14:10,karen.scott,IT,Security Analyst,LOGIN_SUCCESS,/data/it/doc_6075.pdf,10.0.4.33,23,true
+2026-06-04 23:17:45,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_6605.pdf,10.0.1.29,18,true
+2026-06-05 01:04:26,frank.brown,IT,SysAdmin,EMAIL_SEND,/data/it/doc_5700.pdf,10.0.3.21,50,true
+2026-06-05 01:20:01,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_6485.xlsx,10.0.2.26,13,true
+2026-06-05 01:27:00,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_3158.xlsx,10.0.0.13,36,true
+2026-06-05 01:33:16,eve.nguyen,Sales,Account Exec,LOGOUT,/data/sales/doc_6502.pdf,10.0.0.4,45,true
+2026-06-05 02:21:39,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_2716.pdf,10.0.3.36,53,true
+2026-06-05 02:40:27,grace.taylor,Legal,Counsel,FILE_WRITE,/data/legal/doc_7189.pdf,10.0.4.49,9,true
+2026-06-05 06:28:45,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_3382.pdf,10.0.5.40,38,false
+2026-06-05 08:14:25,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_8996.pdf,194.165.17.92,4,false
+2026-06-05 09:12:06,hank.wilson,Engineering,DevOps,PRIV_ESCALATION,/data/engineering/doc_7074.pdf,10.0.3.1,21,true
+2026-06-05 09:26:29,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_7218.pdf,10.0.2.24,30,true
+2026-06-05 09:29:46,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_4497.pdf,91.108.22.43,38,false
+2026-06-05 09:59:24,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_5723.pdf,10.0.5.45,0,true
+2026-06-05 11:03:17,hank.wilson,Engineering,DevOps,CONFIG_CHANGE,/data/engineering/doc_5634.pdf,10.0.5.48,14,true
+2026-06-05 17:09:26,karen.scott,IT,Security Analyst,LOGIN_SUCCESS,/data/it/doc_1447.pdf,10.0.3.3,18,true
+2026-06-05 17:18:27,eve.nguyen,Sales,Account Exec,LOGIN_SUCCESS,/data/sales/doc_2567.pdf,10.0.3.34,33,true
+2026-06-05 17:32:15,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_8931.pdf,91.108.183.107,42,true
+2026-06-05 17:39:42,hank.wilson,Engineering,DevOps,CONFIG_CHANGE,/data/engineering/doc_9184.pdf,91.108.72.90,36,true
+2026-06-05 18:00:56,bob.martin,Finance,Accountant,LOGOUT,/data/finance/doc_5753.xlsx,10.0.4.19,18,true
+2026-06-05 18:17:05,iris.lee,Finance,CFO,DB_QUERY,/data/finance/doc_9812.xlsx,10.0.2.47,39,true
+2026-06-05 18:38:58,jack.kumar,Sales,Sales Director,POLICY_CHECK,/data/sales/doc_5497.pdf,10.0.1.30,36,true
+2026-06-05 18:42:56,carol.white,HR,HR Manager,LOGIN_SUCCESS,/data/hr/doc_1443.pdf,10.0.2.45,8,true
+2026-06-05 19:18:01,karen.scott,IT,Security Analyst,LOGOUT,/data/it/doc_4935.pdf,10.0.3.24,23,true
+2026-06-05 19:18:54,iris.lee,Finance,CFO,DB_QUERY,/data/finance/doc_8156.xlsx,10.0.3.14,24,true
+2026-06-05 19:20:56,jack.kumar,Sales,Sales Director,LOGIN_SUCCESS,/data/sales/doc_2985.pdf,10.0.2.39,9,true
+2026-06-05 19:29:43,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_7078.pdf,10.0.5.28,25,false
+2026-06-05 19:56:50,carol.white,HR,HR Manager,TOKEN_REFRESH,/data/hr/doc_9863.pdf,10.0.4.28,7,true
+2026-06-05 20:46:24,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_9770.pdf,10.0.3.7,4016,true
+2026-06-05 20:53:17,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_2922.pdf,10.0.2.30,39,true
+2026-06-05 21:36:09,jack.kumar,Sales,Sales Director,LOGOUT,/data/sales/doc_6308.pdf,10.0.0.41,21,true
+2026-06-05 22:27:19,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_5776.pdf,10.0.1.13,7345,true
+2026-06-05 23:07:52,hank.wilson,Engineering,DevOps,PRIV_ESCALATION,/data/engineering/doc_9251.pdf,10.0.2.12,32,true
+2026-06-05 23:18:36,carol.white,HR,HR Manager,FILE_WRITE,/data/hr/doc_1522.pdf,10.0.5.10,22,true
+2026-06-05 23:43:28,hank.wilson,Engineering,DevOps,PRIV_ESCALATION,/data/engineering/doc_9990.pdf,10.0.5.10,42,true
+2026-06-06 00:36:30,liam.adams,Engineering,Architect,USB_CONNECT,/data/engineering/doc_8235.pdf,10.0.0.39,41,true
+2026-06-06 00:51:32,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_9454.xlsx,10.0.4.23,520,true
+2026-06-06 01:09:36,iris.lee,Finance,CFO,FILE_WRITE,/data/finance/doc_7425.xlsx,10.0.5.24,27,true
+2026-06-06 01:15:56,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_4939.pdf,10.0.4.29,1420,true
+2026-06-06 01:25:24,hank.wilson,Engineering,DevOps,BULK_EMAIL,/data/engineering/doc_4421.pdf,10.0.0.3,4838,true
+2026-06-06 01:48:06,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_6769.pdf,10.0.0.35,7131,true
+2026-06-06 01:48:28,frank.brown,IT,SysAdmin,POLICY_CHECK,/data/it/doc_5959.pdf,10.0.3.16,12,true
+2026-06-06 02:15:31,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_9948.pdf,10.0.5.34,18,true
+2026-06-06 07:27:32,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_8127.pdf,10.0.2.34,67,true
+2026-06-06 07:48:09,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_7148.pdf,10.0.2.23,4229,true
+2026-06-06 08:12:15,hank.wilson,Engineering,DevOps,BULK_EMAIL,/data/engineering/doc_6421.pdf,10.0.5.44,3887,true
+2026-06-06 08:30:51,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_3135.pdf,10.0.1.13,7,true
+2026-06-06 09:46:59,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_4450.pdf,10.0.0.8,40,true
+2026-06-06 16:21:16,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_6757.pdf,10.0.4.41,45,true
+2026-06-06 16:46:40,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_8260.pdf,10.0.5.26,1962,true
+2026-06-06 17:06:06,grace.taylor,Legal,Counsel,DB_QUERY,/data/legal/doc_7430.pdf,10.0.0.22,15,true
+2026-06-06 17:22:24,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_9697.xlsx,10.0.5.20,341,true
+2026-06-06 17:35:28,eve.nguyen,Sales,Account Exec,POLICY_CHECK,/data/sales/doc_1999.pdf,10.0.0.39,18,true
+2026-06-06 17:38:15,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_7868.pdf,10.0.1.34,33,true
+2026-06-06 17:56:02,alice.chen,Engineering,Senior Dev,LOGOUT,/data/engineering/doc_8274.pdf,10.0.5.26,23,true
+2026-06-06 18:44:41,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_9533.pdf,10.0.4.20,1626,true
+2026-06-06 18:56:45,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_2012.pdf,10.0.5.2,37,false
+2026-06-06 19:03:46,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_5669.pdf,194.165.255.70,23,false
+2026-06-06 20:04:44,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_3972.pdf,10.0.1.44,40,true
+2026-06-06 20:25:42,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_1392.xlsx,10.0.4.35,37,true
+2026-06-06 20:32:16,carol.white,HR,HR Manager,TOKEN_REFRESH,/data/hr/doc_7757.pdf,10.0.0.25,30,true
+2026-06-06 20:33:31,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_2940.pdf,10.0.2.12,37,true
+2026-06-06 20:39:22,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_5243.pdf,10.0.1.5,36,true
+2026-06-06 20:48:23,eve.nguyen,Sales,Account Exec,LOGOUT,/data/sales/doc_7149.pdf,10.0.0.9,4,true
+2026-06-06 20:50:27,frank.brown,IT,SysAdmin,FILE_DOWNLOAD,/data/it/doc_3248.pdf,10.0.4.40,378,true
+2026-06-06 20:51:17,hank.wilson,Engineering,DevOps,OVERSEAS_LOGIN,/data/engineering/doc_1237.pdf,10.0.1.48,11,true
+2026-06-06 20:53:08,bob.martin,Finance,Accountant,CONFIG_VIEW,/data/finance/doc_3903.xlsx,10.0.5.19,49,true
+2026-06-06 21:00:09,carol.white,HR,HR Manager,EMAIL_SEND,/data/hr/doc_5548.pdf,10.0.3.30,35,true
+2026-06-06 21:43:04,alice.chen,Engineering,Senior Dev,FILE_READ,/data/engineering/doc_1781.pdf,10.0.2.1,32,true
+2026-06-06 22:10:08,karen.scott,IT,Security Analyst,LOGOUT,/data/it/doc_1575.pdf,10.0.3.50,4,true
+2026-06-06 23:21:23,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_5557.pdf,10.0.1.14,43,false
+2026-06-06 23:23:16,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_6408.xlsx,10.0.4.15,2,true
+2026-06-06 23:46:02,eve.nguyen,Sales,Account Exec,FILE_DOWNLOAD,/data/sales/doc_6311.pdf,10.0.0.43,354,true
+2026-06-07 00:12:43,grace.taylor,Legal,Counsel,FILE_WRITE,/data/legal/doc_6229.pdf,10.0.4.40,36,true
+2026-06-07 00:23:16,alice.chen,Engineering,Senior Dev,LOGIN_SUCCESS,/data/engineering/doc_7269.pdf,10.0.2.30,13,true
+2026-06-07 01:40:23,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_3003.pdf,10.0.1.19,35,true
+2026-06-07 02:28:44,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_1143.pdf,10.0.0.19,19,true
+2026-06-07 06:44:10,hank.wilson,Engineering,DevOps,DB_EXPORT,/data/engineering/doc_9928.pdf,10.0.5.49,4172,true
+2026-06-07 08:05:47,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_7127.pdf,194.165.84.133,3673,true
+2026-06-07 08:12:24,hank.wilson,Engineering,DevOps,BULK_EMAIL,/data/engineering/doc_5239.pdf,185.220.76.49,3524,true
+2026-06-07 10:34:14,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_5487.pdf,10.0.3.16,49,true
+2026-06-07 16:26:02,hank.wilson,Engineering,DevOps,BULK_EMAIL,/data/engineering/doc_7254.pdf,194.165.58.111,807,true
+2026-06-07 16:29:59,jack.kumar,Sales,Sales Director,CONFIG_VIEW,/data/sales/doc_6140.pdf,10.0.0.29,41,true
+2026-06-07 16:55:59,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_4140.xlsx,10.0.1.20,5,true
+2026-06-07 17:29:26,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_1585.pdf,10.0.4.17,44,true
+2026-06-07 18:56:35,alice.chen,Engineering,Senior Dev,LOGIN_SUCCESS,/data/engineering/doc_5220.pdf,10.0.3.15,20,true
+2026-06-07 19:20:57,hank.wilson,Engineering,DevOps,OVERSEAS_LOGIN,/data/engineering/doc_6777.pdf,10.0.0.28,8,true
+2026-06-07 19:51:16,grace.taylor,Legal,Counsel,EMAIL_SEND,/data/legal/doc_8814.pdf,10.0.3.11,35,true
+2026-06-07 20:08:42,karen.scott,IT,Security Analyst,FILE_READ,/data/it/doc_6351.pdf,10.0.5.2,7,true
+2026-06-07 20:08:49,karen.scott,IT,Security Analyst,LOGOUT,/data/it/doc_5269.pdf,10.0.5.7,8,true
+2026-06-07 20:57:42,alice.chen,Engineering,Senior Dev,TOKEN_REFRESH,/data/engineering/doc_5275.pdf,10.0.1.41,42,true
+2026-06-07 21:05:03,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_5496.pdf,10.0.3.3,23,true
+2026-06-07 21:16:26,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_1902.pdf,10.0.3.14,12,true
+2026-06-07 21:34:30,jack.kumar,Sales,Sales Director,EMAIL_SEND,/data/sales/doc_2422.pdf,10.0.2.28,15,true
+2026-06-07 21:44:57,eve.nguyen,Sales,Account Exec,DB_QUERY,/data/sales/doc_9378.pdf,10.0.5.23,14,true
+2026-06-07 21:50:54,iris.lee,Finance,CFO,EMAIL_SEND,/data/finance/doc_9011.xlsx,10.0.5.41,44,true
+2026-06-07 21:54:21,grace.taylor,Legal,Counsel,DB_QUERY,/data/legal/doc_5803.pdf,10.0.3.35,24,true
+2026-06-07 22:38:11,alice.chen,Engineering,Senior Dev,LOGIN_SUCCESS,/data/engineering/doc_2418.pdf,10.0.1.9,14,true
+2026-06-07 22:47:22,eve.nguyen,Sales,Account Exec,POLICY_CHECK,/data/sales/doc_5950.pdf,10.0.0.11,20,true
+2026-06-07 22:56:26,jack.kumar,Sales,Sales Director,FILE_READ,/data/sales/doc_3315.pdf,10.0.2.27,20,true
+2026-06-07 23:16:26,eve.nguyen,Sales,Account Exec,CONFIG_VIEW,/data/sales/doc_6081.pdf,10.0.0.12,21,true
+2026-06-07 23:16:47,alice.chen,Engineering,Senior Dev,LOGOUT,/data/engineering/doc_9700.pdf,10.0.3.30,47,true
+2026-06-07 23:29:25,grace.taylor,Legal,Counsel,TOKEN_REFRESH,/data/legal/doc_9740.pdf,10.0.0.45,7,true
+2026-06-07 23:32:07,carol.white,HR,HR Manager,FILE_WRITE,/data/hr/doc_6409.pdf,10.0.5.26,50,true
+2026-06-07 23:33:29,eve.nguyen,Sales,Account Exec,DB_QUERY,/data/sales/doc_9785.pdf,10.0.0.15,9,true
+2026-06-08 00:35:29,jack.kumar,Sales,Sales Director,LOGIN_SUCCESS,/data/sales/doc_9875.pdf,10.0.1.11,22,true
+2026-06-08 01:05:49,frank.brown,IT,SysAdmin,POLICY_CHECK,/data/it/doc_8773.pdf,10.0.3.25,20,true
+2026-06-08 01:41:53,grace.taylor,Legal,Counsel,FILE_READ,/data/legal/doc_5926.pdf,10.0.4.37,34,true
+2026-06-08 01:53:44,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_7916.pdf,10.0.3.50,44,true
+2026-06-08 01:54:40,karen.scott,IT,Security Analyst,LOGOUT,/data/it/doc_3331.pdf,10.0.2.9,46,true
+2026-06-08 02:37:43,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_2649.pdf,10.0.2.16,43,true
+2026-06-08 06:51:14,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_6062.pdf,10.0.3.3,36,true
+2026-06-08 07:00:30,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_3565.pdf,10.0.2.27,1790,true
+2026-06-08 07:49:43,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_6802.pdf,10.0.4.24,4,true
+2026-06-08 10:03:15,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_2374.pdf,10.0.3.8,2575,true
+2026-06-08 10:06:07,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_9214.pdf,10.0.5.17,8,false
+2026-06-08 10:54:15,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_5115.pdf,10.0.1.36,160,true
+2026-06-08 11:09:47,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_2676.pdf,10.0.2.44,1613,true
+2026-06-08 11:34:26,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_7464.pdf,10.0.3.38,5458,true
+2026-06-08 11:50:32,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_2119.pdf,10.0.0.9,5479,true
+2026-06-08 11:57:34,hank.wilson,Engineering,DevOps,AFTER_HOURS_LOGIN,/data/engineering/doc_5928.pdf,10.0.0.31,36,true
+2026-06-08 16:55:51,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_5046.pdf,10.0.4.24,1195,true
+2026-06-08 17:05:54,jack.kumar,Sales,Sales Director,LOGOUT,/data/sales/doc_9068.pdf,10.0.5.12,47,true
+2026-06-08 18:34:36,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_5092.pdf,10.0.4.46,5,true
+2026-06-08 18:56:48,karen.scott,IT,Security Analyst,LOGOUT,/data/it/doc_7873.pdf,10.0.3.15,34,true
+2026-06-08 19:36:30,jack.kumar,Sales,Sales Director,EMAIL_SEND,/data/sales/doc_3602.pdf,10.0.5.12,22,true
+2026-06-08 19:38:13,carol.white,HR,HR Manager,FILE_READ,/data/hr/doc_1105.pdf,10.0.4.49,13,true
+2026-06-08 19:53:30,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_4175.pdf,10.0.4.48,6493,true
+2026-06-08 20:01:06,frank.brown,IT,SysAdmin,EMAIL_SEND,/data/it/doc_3216.pdf,10.0.0.24,49,true
+2026-06-08 20:11:57,carol.white,HR,HR Manager,TOKEN_REFRESH,/data/hr/doc_3611.pdf,10.0.5.2,43,true
+2026-06-08 20:46:33,karen.scott,IT,Security Analyst,FILE_WRITE,/data/it/doc_1406.pdf,10.0.2.8,0,true
+2026-06-08 21:47:39,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_6115.xlsx,10.0.5.48,9,true
+2026-06-08 21:57:22,liam.adams,Engineering,Architect,USB_CONNECT,/data/engineering/doc_8141.pdf,10.0.1.1,41,true
+2026-06-08 22:21:42,jack.kumar,Sales,Sales Director,LOGIN_SUCCESS,/data/sales/doc_6731.pdf,10.0.5.28,49,true
+2026-06-08 22:26:55,alice.chen,Engineering,Senior Dev,TOKEN_REFRESH,/data/engineering/doc_1059.pdf,10.0.5.26,22,true
+2026-06-08 22:51:12,alice.chen,Engineering,Senior Dev,FILE_READ,/data/engineering/doc_5469.pdf,10.0.3.11,7,true
+2026-06-08 22:57:06,jack.kumar,Sales,Sales Director,LOGOUT,/data/sales/doc_6738.pdf,10.0.4.10,20,true
+2026-06-08 23:11:29,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_9122.pdf,10.0.0.32,7,true
+2026-06-08 23:26:35,eve.nguyen,Sales,Account Exec,EMAIL_SEND,/data/sales/doc_9359.pdf,10.0.5.32,14,true
+2026-06-08 23:44:42,karen.scott,IT,Security Analyst,TOKEN_REFRESH,/data/it/doc_7084.pdf,10.0.0.5,37,true
+2026-06-09 00:03:53,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_8416.pdf,10.0.0.7,0,true
+2026-06-09 00:04:14,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_4582.pdf,10.0.4.10,1399,true
+2026-06-09 00:15:00,eve.nguyen,Sales,Account Exec,EMAIL_SEND,/data/sales/doc_7741.pdf,10.0.2.31,2,true
+2026-06-09 00:39:26,frank.brown,IT,SysAdmin,LOGOUT,/data/it/doc_4242.pdf,10.0.3.45,2,true
+2026-06-09 00:43:45,bob.martin,Finance,Accountant,LOGIN_SUCCESS,/data/finance/doc_2187.xlsx,10.0.3.34,26,true
+2026-06-09 01:21:27,grace.taylor,Legal,Counsel,DB_QUERY,/data/legal/doc_2209.pdf,10.0.0.34,21,true
+2026-06-09 01:34:48,hank.wilson,Engineering,DevOps,OVERSEAS_LOGIN,/data/engineering/doc_8895.pdf,10.0.1.15,42,true
+2026-06-09 01:37:07,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_5524.xlsx,10.0.5.19,1287,true
+2026-06-09 02:05:26,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_6609.pdf,10.0.4.8,1,true
+2026-06-09 02:24:18,alice.chen,Engineering,Senior Dev,DB_QUERY,/data/engineering/doc_7899.pdf,10.0.0.29,28,true
+2026-06-09 02:41:46,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_9686.pdf,10.0.5.5,6,true
+2026-06-09 02:50:24,carol.white,HR,HR Manager,DB_QUERY,/data/hr/doc_7677.pdf,10.0.1.46,10,true
+2026-06-09 06:13:59,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_5600.pdf,10.0.4.30,27,false
+2026-06-09 07:33:21,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_2524.pdf,10.0.1.16,50,true
+2026-06-09 07:39:29,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_7821.pdf,10.0.2.36,1406,true
+2026-06-09 09:34:54,hank.wilson,Engineering,DevOps,AFTER_HOURS_LOGIN,/data/engineering/doc_4317.pdf,10.0.2.19,42,true
+2026-06-09 09:55:54,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_2426.pdf,10.0.0.5,4082,true
+2026-06-09 10:22:30,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_6087.pdf,10.0.3.29,12,true
+2026-06-09 11:01:54,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_7207.pdf,10.0.0.50,23,true
+2026-06-09 16:25:33,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_4439.pdf,10.0.4.36,43,true
+2026-06-09 16:34:38,carol.white,HR,HR Manager,LOGIN_SUCCESS,/data/hr/doc_1462.pdf,10.0.2.7,5,true
+2026-06-09 16:50:19,jack.kumar,Sales,Sales Director,LOGOUT,/data/sales/doc_9128.pdf,10.0.0.11,26,true
+2026-06-09 16:55:13,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_4778.pdf,10.0.5.31,50,true
+2026-06-09 17:37:01,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_9676.pdf,91.108.128.64,18,true
+2026-06-09 18:06:39,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_3377.xlsx,10.0.2.21,2,true
+2026-06-09 18:29:21,alice.chen,Engineering,Senior Dev,FILE_WRITE,/data/engineering/doc_7373.pdf,10.0.1.29,8,true
+2026-06-09 18:38:56,hank.wilson,Engineering,DevOps,AFTER_HOURS_LOGIN,/data/engineering/doc_7246.pdf,185.220.133.151,19,true
+2026-06-09 18:45:19,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_4112.xlsx,10.0.4.44,11,true
+2026-06-09 18:51:38,jack.kumar,Sales,Sales Director,EMAIL_SEND,/data/sales/doc_7002.pdf,10.0.1.22,13,true
+2026-06-09 18:56:06,jack.kumar,Sales,Sales Director,CONFIG_VIEW,/data/sales/doc_2632.pdf,10.0.5.23,14,true
+2026-06-09 19:28:21,carol.white,HR,HR Manager,LOGIN_SUCCESS,/data/hr/doc_8023.pdf,10.0.0.12,32,true
+2026-06-09 19:41:47,liam.adams,Engineering,Architect,FILE_DOWNLOAD,/data/engineering/doc_3796.pdf,10.0.1.14,1359,true
+2026-06-09 20:00:45,karen.scott,IT,Security Analyst,TOKEN_REFRESH,/data/it/doc_4843.pdf,10.0.5.43,19,true
+2026-06-09 20:25:22,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_2469.xlsx,10.0.1.11,37,true
+2026-06-09 20:39:31,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_5567.pdf,10.0.4.23,6374,true
+2026-06-09 20:51:55,grace.taylor,Legal,Counsel,TOKEN_REFRESH,/data/legal/doc_6552.pdf,10.0.5.7,6,true
+2026-06-09 21:20:37,bob.martin,Finance,Accountant,POLICY_CHECK,/data/finance/doc_1333.xlsx,10.0.4.26,2,true
+2026-06-09 21:26:38,hank.wilson,Engineering,DevOps,OVERSEAS_LOGIN,/data/engineering/doc_3884.pdf,194.165.106.236,8,true
+2026-06-09 21:32:34,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_5971.pdf,10.0.3.14,24,true
+2026-06-09 21:34:13,iris.lee,Finance,CFO,LOGOUT,/data/finance/doc_5131.xlsx,10.0.4.13,21,true
+2026-06-09 23:06:05,iris.lee,Finance,CFO,EMAIL_SEND,/data/finance/doc_7609.xlsx,10.0.4.26,27,true
+2026-06-09 23:12:30,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_5983.pdf,91.108.244.214,46,true
+2026-06-09 23:30:22,carol.white,HR,HR Manager,DB_QUERY,/data/hr/doc_4995.pdf,10.0.2.22,23,true
+2026-06-10 00:23:08,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_8902.pdf,10.0.1.41,1994,true
+2026-06-10 00:40:11,bob.martin,Finance,Accountant,LOGOUT,/data/finance/doc_4118.xlsx,10.0.2.10,29,true
+2026-06-10 00:42:32,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_3766.pdf,10.0.0.18,37,true
+2026-06-10 00:55:24,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_8178.pdf,10.0.1.26,21,false
+2026-06-10 01:09:01,frank.brown,IT,SysAdmin,LOGOUT,/data/it/doc_9564.pdf,10.0.5.46,11,true
+2026-06-10 01:11:52,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_5321.pdf,10.0.5.4,48,true
+2026-06-10 01:31:06,grace.taylor,Legal,Counsel,TOKEN_REFRESH,/data/legal/doc_1150.pdf,10.0.5.17,24,true
+2026-06-10 01:47:57,iris.lee,Finance,CFO,LOGIN_SUCCESS,/data/finance/doc_4348.xlsx,10.0.5.20,3,true
+2026-06-10 02:05:13,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_9367.pdf,10.0.3.6,49,true
+2026-06-10 02:53:57,jack.kumar,Sales,Sales Director,CONFIG_VIEW,/data/sales/doc_4149.pdf,10.0.1.23,18,true
+2026-06-10 06:33:28,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_8613.pdf,10.0.4.50,1564,true
+2026-06-10 06:35:05,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_9406.pdf,10.0.3.49,8,true
+2026-06-10 07:36:30,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_7494.pdf,10.0.4.38,36,false
+2026-06-10 08:03:18,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_4171.pdf,10.0.5.38,27,false
+2026-06-10 09:19:46,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_1845.pdf,10.0.1.38,5,false
+2026-06-10 10:33:15,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_2925.pdf,10.0.0.14,20,false
+2026-06-10 10:33:58,hank.wilson,Engineering,DevOps,PRIV_ESCALATION,/data/engineering/doc_1210.pdf,10.0.5.25,8,true
+2026-06-10 10:35:57,hank.wilson,Engineering,DevOps,DB_EXPORT,/data/engineering/doc_1611.pdf,91.108.199.122,5163,true
+2026-06-10 10:52:03,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_6136.pdf,10.0.2.18,7509,true
+2026-06-10 11:29:23,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_3576.pdf,10.0.3.44,39,false
+2026-06-10 11:42:32,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_8968.pdf,10.0.4.34,25,true
+2026-06-10 16:24:11,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_1856.pdf,10.0.2.39,42,true
+2026-06-10 17:06:42,jack.kumar,Sales,Sales Director,FILE_READ,/data/sales/doc_6908.pdf,10.0.1.36,17,true
+2026-06-10 17:25:03,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_2974.pdf,185.220.21.122,549,true
+2026-06-10 17:53:11,bob.martin,Finance,Accountant,CONFIG_VIEW,/data/finance/doc_2577.xlsx,10.0.3.25,48,true
+2026-06-10 18:20:21,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_7916.pdf,10.0.2.5,954,true
+2026-06-10 19:09:32,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_8137.pdf,10.0.0.43,1740,true
+2026-06-10 19:16:20,carol.white,HR,HR Manager,LOGOUT,/data/hr/doc_3643.pdf,10.0.2.26,25,true
+2026-06-10 19:16:43,jack.kumar,Sales,Sales Director,DB_QUERY,/data/sales/doc_2232.pdf,10.0.5.7,16,true
+2026-06-10 19:22:11,hank.wilson,Engineering,DevOps,BULK_EMAIL,/data/engineering/doc_5867.pdf,185.220.142.171,5982,true
+2026-06-10 19:22:33,iris.lee,Finance,CFO,EMAIL_SEND,/data/finance/doc_4653.xlsx,10.0.3.36,35,true
+2026-06-10 19:26:14,karen.scott,IT,Security Analyst,LOGIN_SUCCESS,/data/it/doc_3860.pdf,10.0.1.31,27,true
+2026-06-10 19:42:46,iris.lee,Finance,CFO,FILE_WRITE,/data/finance/doc_5502.xlsx,10.0.1.28,11,true
+2026-06-10 20:33:54,hank.wilson,Engineering,DevOps,CONFIG_CHANGE,/data/engineering/doc_7055.pdf,10.0.2.38,45,true
+2026-06-10 21:52:50,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_1779.pdf,10.0.0.1,4178,true
+2026-06-10 22:49:52,carol.white,HR,HR Manager,FILE_WRITE,/data/hr/doc_8714.pdf,10.0.2.12,23,true
+2026-06-11 00:21:40,grace.taylor,Legal,Counsel,DB_QUERY,/data/legal/doc_5689.pdf,10.0.1.34,9,true
+2026-06-11 01:16:34,jack.kumar,Sales,Sales Director,POLICY_CHECK,/data/sales/doc_5858.pdf,10.0.3.49,29,true
+2026-06-11 01:47:39,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_1747.pdf,10.0.4.21,42,true
+2026-06-11 02:03:56,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_8055.xlsx,10.0.1.38,16,true
+2026-06-11 02:50:41,carol.white,HR,HR Manager,EMAIL_SEND,/data/hr/doc_1238.pdf,10.0.5.32,30,true
+2026-06-11 06:10:44,hank.wilson,Engineering,DevOps,AFTER_HOURS_LOGIN,/data/engineering/doc_2921.pdf,194.165.49.253,9,true
+2026-06-11 07:56:16,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_5010.pdf,10.0.5.5,9,true
+2026-06-11 08:03:00,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_1787.pdf,10.0.0.5,47,true
+2026-06-11 10:41:40,liam.adams,Engineering,Architect,FILE_DOWNLOAD,/data/engineering/doc_9432.pdf,10.0.5.11,729,true
+2026-06-11 11:02:03,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_2502.pdf,10.0.0.21,6714,true
+2026-06-11 11:38:05,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_1239.pdf,10.0.5.23,40,true
+2026-06-11 16:32:14,alice.chen,Engineering,Senior Dev,FILE_READ,/data/engineering/doc_8193.pdf,10.0.2.11,35,true
+2026-06-11 17:13:13,bob.martin,Finance,Accountant,FILE_READ,/data/finance/doc_1208.xlsx,10.0.5.7,42,true
+2026-06-11 17:20:09,grace.taylor,Legal,Counsel,FILE_WRITE,/data/legal/doc_9923.pdf,10.0.0.33,7,true
+2026-06-11 17:52:55,eve.nguyen,Sales,Account Exec,FILE_DOWNLOAD,/data/sales/doc_7137.pdf,10.0.5.34,415,true
+2026-06-11 18:20:01,eve.nguyen,Sales,Account Exec,DB_QUERY,/data/sales/doc_6605.pdf,10.0.3.29,47,true
+2026-06-11 18:55:46,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_9388.pdf,10.0.0.40,7,true
+2026-06-11 18:58:33,karen.scott,IT,Security Analyst,FILE_WRITE,/data/it/doc_9307.pdf,10.0.0.34,28,true
+2026-06-11 19:50:59,karen.scott,IT,Security Analyst,TOKEN_REFRESH,/data/it/doc_2313.pdf,10.0.5.49,15,true
+2026-06-11 20:12:05,grace.taylor,Legal,Counsel,DB_QUERY,/data/legal/doc_5480.pdf,10.0.2.8,19,true
+2026-06-11 20:49:36,bob.martin,Finance,Accountant,LOGIN_SUCCESS,/data/finance/doc_2589.xlsx,10.0.3.13,21,true
+2026-06-11 20:53:13,iris.lee,Finance,CFO,DB_QUERY,/data/finance/doc_1334.xlsx,10.0.1.12,25,true
+2026-06-11 20:58:47,carol.white,HR,HR Manager,TOKEN_REFRESH,/data/hr/doc_4781.pdf,10.0.3.11,16,true
+2026-06-11 21:49:44,karen.scott,IT,Security Analyst,FILE_READ,/data/it/doc_1431.pdf,10.0.0.28,39,true
+2026-06-11 22:20:27,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_8420.pdf,10.0.5.20,18,true
+2026-06-11 22:48:43,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_7668.pdf,10.0.1.46,15,false
+2026-06-11 22:56:12,alice.chen,Engineering,Senior Dev,DB_QUERY,/data/engineering/doc_6821.pdf,10.0.0.43,22,true
+2026-06-11 23:27:47,liam.adams,Engineering,Architect,FILE_DOWNLOAD,/data/engineering/doc_6710.pdf,10.0.1.32,1055,true
+2026-06-12 00:03:09,jack.kumar,Sales,Sales Director,LOGIN_SUCCESS,/data/sales/doc_6745.pdf,10.0.2.1,21,true
+2026-06-12 00:15:38,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_1065.pdf,10.0.5.36,147,true
+2026-06-12 00:25:48,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_2017.pdf,10.0.4.46,994,true
+2026-06-12 00:26:50,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_1843.pdf,10.0.2.18,44,false
+2026-06-12 00:44:10,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_3169.pdf,10.0.0.29,24,true
+2026-06-12 00:58:46,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_5758.pdf,10.0.4.13,1830,true
+2026-06-12 02:37:27,hank.wilson,Engineering,DevOps,PRIV_ESCALATION,/data/engineering/doc_2349.pdf,10.0.2.17,18,true
+2026-06-12 02:42:15,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_8577.pdf,91.108.61.53,46,true
+2026-06-12 02:51:53,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_4713.xlsx,10.0.3.18,120,true
+2026-06-12 06:20:14,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_3908.pdf,91.108.197.250,7346,true
+2026-06-12 06:36:54,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_8043.pdf,10.0.1.15,449,true
+2026-06-12 08:02:52,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_5704.pdf,10.0.3.23,30,true
+2026-06-12 08:06:13,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_7047.pdf,10.0.2.17,1285,true
+2026-06-12 08:21:16,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_9698.pdf,10.0.0.13,1441,true
+2026-06-12 16:20:56,bob.martin,Finance,Accountant,CONFIG_VIEW,/data/finance/doc_3513.xlsx,10.0.1.35,24,true
+2026-06-12 17:04:51,frank.brown,IT,SysAdmin,EMAIL_SEND,/data/it/doc_7131.pdf,10.0.4.25,38,true
+2026-06-12 17:31:00,carol.white,HR,HR Manager,DB_QUERY,/data/hr/doc_1980.pdf,10.0.3.21,24,true
+2026-06-12 17:32:17,jack.kumar,Sales,Sales Director,POLICY_CHECK,/data/sales/doc_5066.pdf,10.0.2.42,21,true
+2026-06-12 17:55:28,karen.scott,IT,Security Analyst,DB_QUERY,/data/it/doc_5309.pdf,10.0.1.37,44,true
+2026-06-12 19:42:42,iris.lee,Finance,CFO,TOKEN_REFRESH,/data/finance/doc_4941.xlsx,10.0.1.10,33,true
+2026-06-12 19:43:21,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_4411.pdf,10.0.2.47,50,true
+2026-06-12 19:54:36,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_8277.pdf,10.0.3.9,17,true
+2026-06-12 19:59:34,alice.chen,Engineering,Senior Dev,LOGIN_SUCCESS,/data/engineering/doc_4245.pdf,10.0.3.34,5,true
+2026-06-12 20:08:32,grace.taylor,Legal,Counsel,LOGIN_SUCCESS,/data/legal/doc_3530.pdf,10.0.3.16,31,true
+2026-06-12 20:15:01,frank.brown,IT,SysAdmin,FILE_DOWNLOAD,/data/it/doc_3377.pdf,10.0.5.14,1970,true
+2026-06-12 20:15:30,grace.taylor,Legal,Counsel,TOKEN_REFRESH,/data/legal/doc_5655.pdf,10.0.4.21,50,true
+2026-06-12 20:31:54,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_9520.pdf,10.0.4.39,50,true
+2026-06-12 20:41:12,iris.lee,Finance,CFO,LOGOUT,/data/finance/doc_6016.xlsx,10.0.0.30,46,true
+2026-06-12 20:43:14,jack.kumar,Sales,Sales Director,FILE_READ,/data/sales/doc_2761.pdf,10.0.3.35,0,true
+2026-06-12 20:50:57,jack.kumar,Sales,Sales Director,EMAIL_SEND,/data/sales/doc_8916.pdf,10.0.0.45,12,true
+2026-06-12 21:11:28,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_8018.pdf,10.0.4.4,24,true
+2026-06-12 21:18:24,jack.kumar,Sales,Sales Director,CONFIG_VIEW,/data/sales/doc_5135.pdf,10.0.2.43,43,true
+2026-06-12 21:30:07,frank.brown,IT,SysAdmin,FILE_DOWNLOAD,/data/it/doc_1162.pdf,10.0.5.9,1590,true
+2026-06-12 22:06:23,jack.kumar,Sales,Sales Director,DB_QUERY,/data/sales/doc_8878.pdf,10.0.1.21,17,true
+2026-06-12 22:27:12,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_9684.pdf,10.0.1.30,6,true
+2026-06-12 22:55:14,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_6652.pdf,10.0.5.5,49,true
+2026-06-12 23:17:08,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_8747.pdf,10.0.5.11,1408,true
+2026-06-12 23:34:30,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_3070.xlsx,10.0.4.5,46,true
+2026-06-13 00:55:53,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_2992.pdf,10.0.5.42,1754,true
+2026-06-13 01:12:22,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_6773.pdf,10.0.0.33,12,true
+2026-06-13 01:37:56,hank.wilson,Engineering,DevOps,BULK_EMAIL,/data/engineering/doc_5761.pdf,10.0.3.25,1892,true
+2026-06-13 01:44:53,carol.white,HR,HR Manager,LOGIN_SUCCESS,/data/hr/doc_8603.pdf,10.0.3.29,8,true
+2026-06-13 02:04:35,alice.chen,Engineering,Senior Dev,EMAIL_SEND,/data/engineering/doc_6794.pdf,10.0.4.12,12,true
+2026-06-13 07:50:16,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_9271.pdf,185.220.95.108,16,true
+2026-06-13 10:35:22,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_2561.pdf,10.0.0.18,16,true
+2026-06-13 16:17:01,jack.kumar,Sales,Sales Director,CONFIG_VIEW,/data/sales/doc_6277.pdf,10.0.3.41,39,true
+2026-06-13 16:35:11,grace.taylor,Legal,Counsel,TOKEN_REFRESH,/data/legal/doc_4928.pdf,10.0.4.41,28,true
+2026-06-13 17:01:43,frank.brown,IT,SysAdmin,LOGOUT,/data/it/doc_7126.pdf,10.0.1.9,33,true
+2026-06-13 17:10:53,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_5417.pdf,10.0.5.47,25,true
+2026-06-13 17:11:25,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_8548.pdf,10.0.3.39,6,true
+2026-06-13 17:11:34,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_3401.pdf,10.0.5.40,4079,true
+2026-06-13 17:13:36,eve.nguyen,Sales,Account Exec,POLICY_CHECK,/data/sales/doc_2837.pdf,10.0.2.30,23,true
+2026-06-13 17:13:53,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_6175.pdf,10.0.4.15,5792,true
+2026-06-13 17:17:37,grace.taylor,Legal,Counsel,FILE_WRITE,/data/legal/doc_7366.pdf,10.0.0.48,22,true
+2026-06-13 17:48:36,jack.kumar,Sales,Sales Director,CONFIG_VIEW,/data/sales/doc_1337.pdf,10.0.2.24,50,true
+2026-06-13 18:14:52,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_3234.pdf,10.0.2.47,512,true
+2026-06-13 19:25:21,alice.chen,Engineering,Senior Dev,EMAIL_SEND,/data/engineering/doc_7078.pdf,10.0.3.27,25,true
+2026-06-13 20:31:10,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_8679.pdf,10.0.3.42,3721,true
+2026-06-13 20:32:12,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_8468.pdf,185.220.122.134,539,true
+2026-06-13 21:31:46,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_1098.pdf,91.108.115.140,5,true
+2026-06-13 21:35:16,frank.brown,IT,SysAdmin,LOGOUT,/data/it/doc_8253.pdf,10.0.4.27,43,true
+2026-06-13 21:40:05,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_3981.pdf,10.0.5.27,10,true
+2026-06-13 21:53:00,eve.nguyen,Sales,Account Exec,LOGIN_SUCCESS,/data/sales/doc_4906.pdf,10.0.2.15,6,true
+2026-06-13 21:56:27,eve.nguyen,Sales,Account Exec,LOGOUT,/data/sales/doc_3254.pdf,10.0.5.23,16,true
+2026-06-14 00:39:08,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_3320.pdf,91.108.232.99,23,true
+2026-06-14 00:47:48,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_5042.pdf,10.0.5.15,12,true
+2026-06-14 00:57:42,karen.scott,IT,Security Analyst,DB_QUERY,/data/it/doc_7624.pdf,10.0.4.18,2,true
+2026-06-14 01:07:06,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_4340.pdf,10.0.3.12,7,true
+2026-06-14 01:25:08,eve.nguyen,Sales,Account Exec,FILE_DOWNLOAD,/data/sales/doc_8891.pdf,10.0.1.27,1796,true
+2026-06-14 01:41:50,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_8168.pdf,10.0.4.46,47,true
+2026-06-14 01:50:03,eve.nguyen,Sales,Account Exec,LOGIN_SUCCESS,/data/sales/doc_2882.pdf,10.0.4.36,3,true
+2026-06-14 02:32:26,frank.brown,IT,SysAdmin,EMAIL_SEND,/data/it/doc_2764.pdf,10.0.5.35,0,true
+2026-06-14 02:52:24,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_1693.pdf,10.0.2.24,1,true
+2026-06-14 06:30:46,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_3807.pdf,194.165.251.149,9,true
+2026-06-14 08:42:32,hank.wilson,Engineering,DevOps,DB_EXPORT,/data/engineering/doc_5034.pdf,10.0.0.5,5629,true
+2026-06-14 08:46:32,hank.wilson,Engineering,DevOps,CONFIG_CHANGE,/data/engineering/doc_1500.pdf,10.0.2.12,10,true
+2026-06-14 09:29:22,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_8874.pdf,10.0.3.12,4,true
+2026-06-14 10:39:16,liam.adams,Engineering,Architect,USB_CONNECT,/data/engineering/doc_3661.pdf,10.0.3.24,5,true
+2026-06-14 16:03:20,bob.martin,Finance,Accountant,FILE_READ,/data/finance/doc_5798.xlsx,10.0.0.43,12,true
+2026-06-14 16:21:14,frank.brown,IT,SysAdmin,EMAIL_SEND,/data/it/doc_4250.pdf,10.0.2.21,3,true
+2026-06-14 17:28:13,eve.nguyen,Sales,Account Exec,POLICY_CHECK,/data/sales/doc_8935.pdf,10.0.5.4,8,true
+2026-06-14 17:57:41,iris.lee,Finance,CFO,EMAIL_SEND,/data/finance/doc_7023.xlsx,10.0.0.21,22,true
+2026-06-14 18:02:04,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_5798.xlsx,10.0.2.44,34,true
+2026-06-14 19:56:42,bob.martin,Finance,Accountant,CONFIG_VIEW,/data/finance/doc_1290.xlsx,10.0.4.38,42,true
+2026-06-14 20:04:13,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_4063.pdf,10.0.3.45,37,false
+2026-06-14 20:36:03,grace.taylor,Legal,Counsel,TOKEN_REFRESH,/data/legal/doc_6235.pdf,10.0.0.43,0,true
+2026-06-14 20:47:24,carol.white,HR,HR Manager,EMAIL_SEND,/data/hr/doc_9060.pdf,10.0.2.2,5,true
+2026-06-14 20:48:05,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_8805.pdf,10.0.0.30,2985,true
+2026-06-14 20:56:18,alice.chen,Engineering,Senior Dev,DB_QUERY,/data/engineering/doc_3611.pdf,10.0.5.40,26,true
+2026-06-14 21:08:30,bob.martin,Finance,Accountant,LOGIN_SUCCESS,/data/finance/doc_9224.xlsx,10.0.0.24,39,true
+2026-06-14 21:16:10,alice.chen,Engineering,Senior Dev,LOGOUT,/data/engineering/doc_7508.pdf,10.0.4.4,8,true
+2026-06-14 21:33:51,iris.lee,Finance,CFO,LOGIN_SUCCESS,/data/finance/doc_9847.xlsx,10.0.2.39,25,true
+2026-06-14 21:43:57,eve.nguyen,Sales,Account Exec,DB_QUERY,/data/sales/doc_6695.pdf,10.0.1.35,28,true
+2026-06-14 22:17:38,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_3866.pdf,10.0.4.35,25,false
+2026-06-14 22:55:45,eve.nguyen,Sales,Account Exec,FILE_DOWNLOAD,/data/sales/doc_1061.pdf,10.0.1.8,1572,true
+2026-06-14 23:22:57,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_7796.pdf,10.0.2.41,7545,true
+2026-06-14 23:36:12,jack.kumar,Sales,Sales Director,LOGOUT,/data/sales/doc_6901.pdf,10.0.2.18,33,true
+2026-06-14 23:51:04,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_6199.xlsx,10.0.2.11,2,true
+2026-06-15 00:53:16,iris.lee,Finance,CFO,EMAIL_SEND,/data/finance/doc_6750.xlsx,10.0.2.1,4,true
+2026-06-15 01:03:31,eve.nguyen,Sales,Account Exec,LOGOUT,/data/sales/doc_1141.pdf,10.0.3.29,17,true
+2026-06-15 01:06:36,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_8937.pdf,10.0.1.45,47,true
+2026-06-15 01:08:16,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_6053.pdf,10.0.1.29,25,false
+2026-06-15 01:10:00,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_9142.pdf,10.0.2.20,41,true
+2026-06-15 01:48:58,frank.brown,IT,SysAdmin,LOGOUT,/data/it/doc_9763.pdf,10.0.5.32,5,true
+2026-06-15 02:03:48,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_2644.pdf,10.0.3.10,30,true
+2026-06-15 02:05:59,alice.chen,Engineering,Senior Dev,LOGIN_SUCCESS,/data/engineering/doc_3341.pdf,10.0.5.6,27,true
+2026-06-15 02:09:59,hank.wilson,Engineering,DevOps,OVERSEAS_LOGIN,/data/engineering/doc_2759.pdf,91.108.73.211,10,true
+2026-06-15 02:12:19,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_3401.xlsx,10.0.5.8,417,true
+2026-06-15 02:20:17,carol.white,HR,HR Manager,LOGOUT,/data/hr/doc_3349.pdf,10.0.1.40,47,true
+2026-06-15 02:50:45,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_4588.pdf,91.108.161.186,708,true
+2026-06-15 02:54:15,eve.nguyen,Sales,Account Exec,LOGIN_SUCCESS,/data/sales/doc_2818.pdf,10.0.3.25,28,true
+2026-06-15 07:52:33,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_9366.pdf,10.0.0.23,7154,true
+2026-06-15 08:20:12,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_8556.pdf,10.0.5.22,4954,true
+2026-06-15 08:37:30,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_3846.pdf,10.0.5.42,5505,true
+2026-06-15 09:50:16,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_5847.pdf,10.0.1.7,6237,true
+2026-06-15 10:50:47,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_1624.pdf,10.0.0.36,13,true
+2026-06-15 10:55:57,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_5984.pdf,10.0.1.40,11,true
+2026-06-15 16:42:01,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_2219.pdf,10.0.4.18,19,true
+2026-06-15 16:47:56,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_6422.pdf,185.220.135.252,31,true
+2026-06-15 17:08:57,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_6171.pdf,10.0.2.22,4608,true
+2026-06-15 17:34:47,iris.lee,Finance,CFO,LOGOUT,/data/finance/doc_7748.xlsx,10.0.4.19,15,true
+2026-06-15 18:04:36,iris.lee,Finance,CFO,DB_QUERY,/data/finance/doc_6554.xlsx,10.0.5.14,35,true
+2026-06-15 18:51:50,carol.white,HR,HR Manager,FILE_READ,/data/hr/doc_3112.pdf,10.0.2.36,4,true
+2026-06-15 19:03:01,bob.martin,Finance,Accountant,LOGOUT,/data/finance/doc_2283.xlsx,10.0.1.10,22,true
+2026-06-15 19:10:23,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_7608.pdf,10.0.5.21,3157,true
+2026-06-15 19:14:56,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_1613.pdf,10.0.2.34,48,true
+2026-06-15 19:33:00,alice.chen,Engineering,Senior Dev,LOGOUT,/data/engineering/doc_2182.pdf,10.0.2.32,7,true
+2026-06-15 19:44:35,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_1118.pdf,10.0.3.43,43,true
+2026-06-15 19:57:06,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_6905.pdf,10.0.2.43,37,true
+2026-06-15 20:10:34,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_1293.pdf,91.108.46.40,31,true
+2026-06-15 20:33:18,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_4327.pdf,10.0.2.23,19,true
+2026-06-15 21:09:41,frank.brown,IT,SysAdmin,LOGOUT,/data/it/doc_3942.pdf,10.0.5.10,31,true
+2026-06-15 21:23:28,hank.wilson,Engineering,DevOps,CONFIG_CHANGE,/data/engineering/doc_5276.pdf,194.165.106.192,47,true
+2026-06-15 22:52:21,hank.wilson,Engineering,DevOps,BULK_EMAIL,/data/engineering/doc_1350.pdf,10.0.2.32,7876,true
+2026-06-15 23:23:19,hank.wilson,Engineering,DevOps,BULK_EMAIL,/data/engineering/doc_3677.pdf,194.165.96.26,7594,true
+2026-06-15 23:35:13,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_7314.pdf,10.0.0.21,474,true
+2026-06-16 00:18:53,carol.white,HR,HR Manager,FILE_WRITE,/data/hr/doc_1534.pdf,10.0.0.50,38,true
+2026-06-16 00:20:59,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_6095.pdf,10.0.2.12,1124,true
+2026-06-16 00:50:21,iris.lee,Finance,CFO,EMAIL_SEND,/data/finance/doc_7339.xlsx,10.0.1.48,40,true
+2026-06-16 01:30:57,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_1049.pdf,10.0.2.34,50,true
+2026-06-16 01:46:50,bob.martin,Finance,Accountant,LOGIN_SUCCESS,/data/finance/doc_3727.xlsx,10.0.0.11,38,true
+2026-06-16 01:49:06,carol.white,HR,HR Manager,LOGIN_SUCCESS,/data/hr/doc_8446.pdf,10.0.0.44,30,true
+2026-06-16 02:05:42,liam.adams,Engineering,Architect,FILE_DOWNLOAD,/data/engineering/doc_8327.pdf,10.0.0.33,1818,true
+2026-06-16 02:21:49,karen.scott,IT,Security Analyst,TOKEN_REFRESH,/data/it/doc_1321.pdf,10.0.1.50,12,true
+2026-06-16 02:48:10,iris.lee,Finance,CFO,TOKEN_REFRESH,/data/finance/doc_7101.xlsx,10.0.5.50,22,true
+2026-06-16 07:43:05,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_2256.pdf,10.0.5.20,50,true
+2026-06-16 07:53:16,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_3891.pdf,10.0.5.4,7990,true
+2026-06-16 08:33:09,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_8785.pdf,10.0.1.46,493,true
+2026-06-16 08:47:39,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_9342.pdf,10.0.3.30,31,true
+2026-06-16 09:01:41,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_7732.pdf,10.0.0.36,6272,true
+2026-06-16 09:52:08,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_7530.pdf,10.0.4.28,2057,true
+2026-06-16 10:09:03,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_6798.pdf,10.0.2.42,1621,true
+2026-06-16 11:32:17,hank.wilson,Engineering,DevOps,AFTER_HOURS_LOGIN,/data/engineering/doc_9031.pdf,10.0.3.18,19,true
+2026-06-16 16:00:33,eve.nguyen,Sales,Account Exec,LOGIN_SUCCESS,/data/sales/doc_5605.pdf,10.0.4.44,11,true
+2026-06-16 16:05:19,eve.nguyen,Sales,Account Exec,CONFIG_VIEW,/data/sales/doc_2696.pdf,10.0.0.30,6,true
+2026-06-16 16:26:16,jack.kumar,Sales,Sales Director,LOGIN_SUCCESS,/data/sales/doc_3009.pdf,10.0.0.22,5,true
+2026-06-16 16:45:45,grace.taylor,Legal,Counsel,FILE_READ,/data/legal/doc_7592.pdf,10.0.5.48,14,true
+2026-06-16 17:18:24,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_1258.pdf,10.0.4.43,2091,true
+2026-06-16 17:20:25,alice.chen,Engineering,Senior Dev,TOKEN_REFRESH,/data/engineering/doc_1124.pdf,10.0.2.36,2,true
+2026-06-16 17:44:58,iris.lee,Finance,CFO,EMAIL_SEND,/data/finance/doc_9858.xlsx,10.0.2.13,16,true
+2026-06-16 18:03:38,hank.wilson,Engineering,DevOps,AFTER_HOURS_LOGIN,/data/engineering/doc_9521.pdf,185.220.128.69,47,true
+2026-06-16 18:47:57,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_5202.xlsx,10.0.1.44,15,true
+2026-06-16 18:53:46,jack.kumar,Sales,Sales Director,EMAIL_SEND,/data/sales/doc_2678.pdf,10.0.1.12,30,true
+2026-06-16 20:28:36,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_1706.pdf,10.0.3.15,25,false
+2026-06-16 20:43:50,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_4952.pdf,10.0.2.7,46,true
+2026-06-16 20:45:41,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_5204.pdf,91.108.48.80,50,false
+2026-06-16 21:30:23,liam.adams,Engineering,Architect,FILE_DOWNLOAD,/data/engineering/doc_8616.pdf,10.0.4.13,740,true
+2026-06-16 22:18:32,eve.nguyen,Sales,Account Exec,LOGIN_SUCCESS,/data/sales/doc_5241.pdf,10.0.2.32,21,true
+2026-06-16 23:08:57,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_7297.pdf,10.0.3.42,356,true
+2026-06-16 23:13:37,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_1586.pdf,10.0.2.32,4988,true
+2026-06-16 23:20:21,jack.kumar,Sales,Sales Director,POLICY_CHECK,/data/sales/doc_5382.pdf,10.0.1.31,16,true
+2026-06-16 23:52:25,grace.taylor,Legal,Counsel,FILE_READ,/data/legal/doc_3813.pdf,10.0.5.22,24,true
+2026-06-16 23:57:26,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_4298.pdf,10.0.2.43,15,true
+2026-06-17 00:13:56,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_4161.pdf,10.0.0.21,4085,true
+2026-06-17 00:46:10,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_9072.pdf,10.0.3.12,46,true
+2026-06-17 01:13:54,bob.martin,Finance,Accountant,LOGOUT,/data/finance/doc_8338.xlsx,10.0.4.20,49,true
+2026-06-17 01:21:25,jack.kumar,Sales,Sales Director,LOGIN_SUCCESS,/data/sales/doc_5072.pdf,10.0.3.23,26,true
+2026-06-17 01:42:35,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_1868.pdf,10.0.2.45,11,true
+2026-06-17 02:02:48,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_7616.pdf,10.0.3.36,2121,true
+2026-06-17 02:14:43,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_2753.pdf,10.0.0.8,20,false
+2026-06-17 06:37:34,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_1564.pdf,10.0.4.14,6108,true
+2026-06-17 07:18:46,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_4220.pdf,185.220.86.9,641,true
+2026-06-17 11:14:37,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_5245.pdf,10.0.1.44,679,true
+2026-06-17 16:23:23,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_4751.pdf,91.108.182.98,3123,true
+2026-06-17 16:36:52,grace.taylor,Legal,Counsel,EMAIL_SEND,/data/legal/doc_3594.pdf,10.0.2.15,7,true
+2026-06-17 17:05:32,frank.brown,IT,SysAdmin,FILE_DOWNLOAD,/data/it/doc_6141.pdf,10.0.3.6,660,true
+2026-06-17 17:18:58,alice.chen,Engineering,Senior Dev,EMAIL_SEND,/data/engineering/doc_9736.pdf,10.0.2.31,43,true
+2026-06-17 17:19:36,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_9707.pdf,10.0.2.7,1764,true
+2026-06-17 17:49:12,hank.wilson,Engineering,DevOps,OVERSEAS_LOGIN,/data/engineering/doc_5786.pdf,10.0.5.46,14,true
+2026-06-17 17:59:59,jack.kumar,Sales,Sales Director,POLICY_CHECK,/data/sales/doc_7554.pdf,10.0.2.24,4,true
+2026-06-17 18:26:03,bob.martin,Finance,Accountant,LOGIN_SUCCESS,/data/finance/doc_5256.xlsx,10.0.1.42,13,true
+2026-06-17 18:42:11,alice.chen,Engineering,Senior Dev,LOGOUT,/data/engineering/doc_3804.pdf,10.0.0.2,2,true
+2026-06-17 19:30:29,frank.brown,IT,SysAdmin,LOGOUT,/data/it/doc_5075.pdf,10.0.0.18,20,true
+2026-06-17 19:38:14,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_3811.pdf,10.0.2.31,22,true
+2026-06-17 20:14:11,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_8722.pdf,10.0.5.31,44,true
+2026-06-17 20:18:23,karen.scott,IT,Security Analyst,LOGIN_SUCCESS,/data/it/doc_8108.pdf,10.0.1.16,3,true
+2026-06-17 20:19:16,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_5491.xlsx,10.0.1.49,46,true
+2026-06-17 20:44:54,karen.scott,IT,Security Analyst,FILE_READ,/data/it/doc_7441.pdf,10.0.2.43,6,true
+2026-06-17 21:15:38,bob.martin,Finance,Accountant,CONFIG_VIEW,/data/finance/doc_5694.xlsx,10.0.4.7,44,true
+2026-06-17 21:26:50,eve.nguyen,Sales,Account Exec,CONFIG_VIEW,/data/sales/doc_3194.pdf,10.0.5.10,15,true
+2026-06-17 21:42:38,frank.brown,IT,SysAdmin,LOGOUT,/data/it/doc_1687.pdf,10.0.3.43,12,true
+2026-06-17 22:00:30,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_5108.pdf,10.0.0.6,17,true
+2026-06-17 22:43:44,alice.chen,Engineering,Senior Dev,EMAIL_SEND,/data/engineering/doc_9016.pdf,10.0.0.40,34,true
+2026-06-17 22:45:13,jack.kumar,Sales,Sales Director,EMAIL_SEND,/data/sales/doc_2976.pdf,10.0.5.47,38,true
+2026-06-17 22:58:56,jack.kumar,Sales,Sales Director,LOGOUT,/data/sales/doc_6050.pdf,10.0.5.29,6,true
+2026-06-17 23:39:54,karen.scott,IT,Security Analyst,FILE_WRITE,/data/it/doc_4690.pdf,10.0.3.20,13,true
+2026-06-18 00:18:29,liam.adams,Engineering,Architect,FILE_DOWNLOAD,/data/engineering/doc_3724.pdf,10.0.1.23,923,true
+2026-06-18 00:23:05,karen.scott,IT,Security Analyst,LOGIN_SUCCESS,/data/it/doc_5974.pdf,10.0.3.40,16,true
+2026-06-18 00:38:38,grace.taylor,Legal,Counsel,DB_QUERY,/data/legal/doc_5738.pdf,10.0.3.16,33,true
+2026-06-18 02:02:20,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_6365.pdf,10.0.3.44,1876,true
+2026-06-18 02:12:26,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_6929.pdf,10.0.4.30,4226,true
+2026-06-18 02:38:27,bob.martin,Finance,Accountant,LOGIN_SUCCESS,/data/finance/doc_6694.xlsx,10.0.3.11,45,true
+2026-06-18 02:43:51,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_4845.xlsx,10.0.4.5,32,true
+2026-06-18 02:46:59,bob.martin,Finance,Accountant,POLICY_CHECK,/data/finance/doc_2588.xlsx,10.0.1.25,0,true
+2026-06-18 02:47:55,karen.scott,IT,Security Analyst,LOGIN_SUCCESS,/data/it/doc_3074.pdf,10.0.1.29,18,true
+2026-06-18 02:50:28,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_8232.pdf,194.165.246.56,26,true
+2026-06-18 02:55:52,jack.kumar,Sales,Sales Director,FILE_DOWNLOAD,/data/sales/doc_1339.pdf,10.0.1.24,986,true
+2026-06-18 06:02:33,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_9207.pdf,10.0.5.21,1908,true
+2026-06-18 06:07:13,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_1947.pdf,10.0.4.45,954,true
+2026-06-18 07:42:52,liam.adams,Engineering,Architect,USB_CONNECT,/data/engineering/doc_5225.pdf,10.0.4.31,7,true
+2026-06-18 08:05:39,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_5935.pdf,10.0.4.7,27,true
+2026-06-18 08:07:24,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_6274.pdf,10.0.3.19,4363,true
+2026-06-18 08:25:39,liam.adams,Engineering,Architect,FILE_DOWNLOAD,/data/engineering/doc_4798.pdf,10.0.5.26,241,true
+2026-06-18 11:23:56,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_3209.pdf,10.0.2.29,15,true
+2026-06-18 11:27:06,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_4467.pdf,91.108.98.253,47,true
+2026-06-18 11:40:59,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_2250.pdf,10.0.2.12,49,true
+2026-06-18 11:58:47,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_5167.pdf,10.0.4.42,40,true
+2026-06-18 17:42:33,jack.kumar,Sales,Sales Director,LOGOUT,/data/sales/doc_6925.pdf,10.0.2.5,7,true
+2026-06-18 18:09:26,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_1438.pdf,10.0.5.21,19,true
+2026-06-18 18:11:07,frank.brown,IT,SysAdmin,POLICY_CHECK,/data/it/doc_3982.pdf,10.0.3.6,24,true
+2026-06-18 18:21:44,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_9998.xlsx,10.0.5.7,1633,true
+2026-06-18 18:23:12,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_2686.pdf,10.0.0.33,9,true
+2026-06-18 18:24:35,eve.nguyen,Sales,Account Exec,LOGIN_SUCCESS,/data/sales/doc_3557.pdf,10.0.4.34,29,true
+2026-06-18 18:43:25,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_6425.pdf,10.0.4.34,2116,true
+2026-06-18 19:11:30,liam.adams,Engineering,Architect,LARGE_DOWNLOAD,/data/engineering/doc_5431.pdf,10.0.5.18,2068,true
+2026-06-18 19:27:50,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_6533.xlsx,10.0.4.1,9,true
+2026-06-18 19:40:25,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_8660.pdf,10.0.0.11,14,true
+2026-06-18 21:02:04,carol.white,HR,HR Manager,TOKEN_REFRESH,/data/hr/doc_1255.pdf,10.0.1.47,0,true
+2026-06-18 22:03:43,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_7723.pdf,10.0.0.29,13,true
+2026-06-18 22:20:21,carol.white,HR,HR Manager,FILE_WRITE,/data/hr/doc_2466.pdf,10.0.5.5,13,true
+2026-06-18 22:56:24,bob.martin,Finance,Accountant,POLICY_CHECK,/data/finance/doc_5306.xlsx,10.0.4.42,49,true
+2026-06-18 23:21:43,eve.nguyen,Sales,Account Exec,CONFIG_VIEW,/data/sales/doc_4667.pdf,10.0.4.14,16,true
+2026-06-19 00:12:00,alice.chen,Engineering,Senior Dev,FILE_READ,/data/engineering/doc_3742.pdf,10.0.2.44,33,true
+2026-06-19 00:16:09,carol.white,HR,HR Manager,LOGOUT,/data/hr/doc_3102.pdf,10.0.3.34,15,true
+2026-06-19 00:19:01,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_6636.xlsx,10.0.4.38,1,true
+2026-06-19 00:51:05,karen.scott,IT,Security Analyst,FILE_WRITE,/data/it/doc_1282.pdf,10.0.0.3,6,true
+2026-06-19 01:11:43,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_8806.pdf,10.0.2.4,43,true
+2026-06-19 02:08:23,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_7850.pdf,10.0.4.47,2267,true
+2026-06-19 06:36:58,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_7266.pdf,10.0.3.36,50,false
+2026-06-19 07:33:15,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_3452.pdf,10.0.2.37,25,true
+2026-06-19 07:33:28,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_6107.pdf,10.0.2.50,1092,true
+2026-06-19 08:12:12,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_8063.pdf,10.0.0.33,7541,true
+2026-06-19 08:42:09,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_8274.pdf,10.0.2.11,31,false
+2026-06-19 08:44:53,hank.wilson,Engineering,DevOps,PRIV_ESCALATION,/data/engineering/doc_4482.pdf,10.0.2.31,31,true
+2026-06-19 10:57:15,hank.wilson,Engineering,DevOps,CONFIG_CHANGE,/data/engineering/doc_5227.pdf,91.108.55.55,3,true
+2026-06-19 16:24:01,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_3092.pdf,10.0.1.19,6,false
+2026-06-19 16:25:26,grace.taylor,Legal,Counsel,FILE_WRITE,/data/legal/doc_7173.pdf,10.0.3.28,48,true
+2026-06-19 16:31:29,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_4686.xlsx,10.0.5.19,8,true
+2026-06-19 17:03:17,hank.wilson,Engineering,DevOps,OVERSEAS_LOGIN,/data/engineering/doc_1134.pdf,194.165.21.136,13,true
+2026-06-19 17:11:17,frank.brown,IT,SysAdmin,POLICY_CHECK,/data/it/doc_3367.pdf,10.0.4.36,4,true
+2026-06-19 17:26:59,jack.kumar,Sales,Sales Director,FILE_READ,/data/sales/doc_5666.pdf,10.0.0.11,47,true
+2026-06-19 17:58:54,dave.jones,Engineering,Junior Dev,DB_EXPORT,/data/engineering/doc_4422.pdf,10.0.0.16,2669,true
+2026-06-19 18:06:16,eve.nguyen,Sales,Account Exec,LOGOUT,/data/sales/doc_1509.pdf,10.0.4.47,28,true
+2026-06-19 18:37:35,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_2183.pdf,10.0.3.1,1,true
+2026-06-19 19:31:13,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_4304.xlsx,10.0.0.28,45,true
+2026-06-19 19:55:56,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_9524.pdf,10.0.2.29,22,true
+2026-06-19 21:00:25,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_7604.pdf,10.0.0.40,42,true
+2026-06-19 21:27:57,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_3798.pdf,10.0.4.21,37,true
+2026-06-19 21:41:53,bob.martin,Finance,Accountant,CONFIG_VIEW,/data/finance/doc_4338.xlsx,10.0.2.7,24,true
+2026-06-19 21:52:23,carol.white,HR,HR Manager,FILE_WRITE,/data/hr/doc_7797.pdf,10.0.1.43,34,true
+2026-06-19 23:09:35,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_2907.pdf,10.0.4.50,26,true
+2026-06-19 23:55:37,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_6648.pdf,10.0.2.16,1271,true
+2026-06-19 23:57:40,alice.chen,Engineering,Senior Dev,DB_QUERY,/data/engineering/doc_2224.pdf,10.0.5.11,30,true
+2026-06-20 00:04:31,hank.wilson,Engineering,DevOps,PRIV_ESCALATION,/data/engineering/doc_8200.pdf,10.0.1.32,47,true
+2026-06-20 00:11:15,frank.brown,IT,SysAdmin,FILE_DOWNLOAD,/data/it/doc_4186.pdf,10.0.3.35,944,true
+2026-06-20 00:17:56,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_2984.pdf,10.0.3.41,49,false
+2026-06-20 02:06:48,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_6994.pdf,194.165.151.66,34,true
+2026-06-20 02:24:39,karen.scott,IT,Security Analyst,FILE_WRITE,/data/it/doc_7184.pdf,10.0.1.26,49,true
+2026-06-20 02:36:18,alice.chen,Engineering,Senior Dev,LOGOUT,/data/engineering/doc_7528.pdf,10.0.0.26,12,true
+2026-06-20 02:45:17,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_3266.pdf,10.0.0.24,45,true
+2026-06-20 06:06:46,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_3050.pdf,10.0.5.37,30,false
+2026-06-20 06:17:39,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_3884.pdf,10.0.3.15,4,false
+2026-06-20 07:23:43,hank.wilson,Engineering,DevOps,PRIV_ESCALATION,/data/engineering/doc_1517.pdf,194.165.63.58,3,true
+2026-06-20 07:50:44,hank.wilson,Engineering,DevOps,LARGE_DOWNLOAD,/data/engineering/doc_5696.pdf,10.0.3.7,5394,true
+2026-06-20 08:59:19,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_1108.pdf,10.0.0.5,836,true
+2026-06-20 09:37:53,hank.wilson,Engineering,DevOps,LOG_DELETE,/data/engineering/doc_2676.pdf,10.0.1.1,18,true
+2026-06-20 11:32:29,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_1338.pdf,10.0.1.27,2494,true
+2026-06-20 11:48:59,dave.jones,Engineering,Junior Dev,AFTER_HOURS_LOGIN,/data/engineering/doc_8909.pdf,10.0.1.38,27,true
+2026-06-20 16:12:17,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_2038.pdf,10.0.4.8,50,true
+2026-06-20 16:14:09,carol.white,HR,HR Manager,DB_QUERY,/data/hr/doc_3057.pdf,10.0.3.12,40,true
+2026-06-20 16:49:53,grace.taylor,Legal,Counsel,TOKEN_REFRESH,/data/legal/doc_9320.pdf,10.0.1.12,26,true
+2026-06-20 16:53:04,bob.martin,Finance,Accountant,DB_QUERY,/data/finance/doc_3104.xlsx,10.0.3.26,16,true
+2026-06-20 17:10:17,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_2071.pdf,10.0.3.49,42,true
+2026-06-20 17:45:41,grace.taylor,Legal,Counsel,DB_QUERY,/data/legal/doc_3818.pdf,10.0.4.22,32,true
+2026-06-20 17:59:47,iris.lee,Finance,CFO,TOKEN_REFRESH,/data/finance/doc_6657.xlsx,10.0.4.14,35,true
+2026-06-20 18:00:43,iris.lee,Finance,CFO,FILE_READ,/data/finance/doc_1079.xlsx,10.0.4.7,16,true
+2026-06-20 18:14:53,liam.adams,Engineering,Architect,DB_EXPORT,/data/engineering/doc_8197.pdf,10.0.4.17,4210,true
+2026-06-20 18:17:34,jack.kumar,Sales,Sales Director,FILE_READ,/data/sales/doc_6962.pdf,10.0.5.46,30,true
+2026-06-20 18:58:37,grace.taylor,Legal,Counsel,FILE_WRITE,/data/legal/doc_2734.pdf,10.0.3.17,30,true
+2026-06-20 19:00:13,hank.wilson,Engineering,DevOps,CONFIG_CHANGE,/data/engineering/doc_8086.pdf,185.220.165.144,9,true
+2026-06-20 19:02:26,jack.kumar,Sales,Sales Director,LOGIN_SUCCESS,/data/sales/doc_3639.pdf,10.0.5.7,15,true
+2026-06-20 19:38:48,bob.martin,Finance,Accountant,FILE_DOWNLOAD,/data/finance/doc_1865.xlsx,10.0.1.22,1301,true
+2026-06-20 20:19:30,carol.white,HR,HR Manager,TOKEN_REFRESH,/data/hr/doc_1496.pdf,10.0.4.12,0,true
+2026-06-20 20:20:42,dave.jones,Engineering,Junior Dev,FILE_DOWNLOAD,/data/engineering/doc_3380.pdf,10.0.0.35,836,true
+2026-06-20 21:06:17,bob.martin,Finance,Accountant,LOGOUT,/data/finance/doc_4983.xlsx,10.0.4.40,19,true
+2026-06-20 21:28:31,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_7592.pdf,10.0.1.44,37,true
+2026-06-20 21:48:41,eve.nguyen,Sales,Account Exec,FILE_DOWNLOAD,/data/sales/doc_2250.pdf,10.0.0.22,754,true
+2026-06-20 22:28:41,frank.brown,IT,SysAdmin,LOGIN_SUCCESS,/data/it/doc_2725.pdf,10.0.0.6,4,true
+2026-06-20 22:37:13,alice.chen,Engineering,Senior Dev,DB_QUERY,/data/engineering/doc_4483.pdf,10.0.2.25,50,true
+2026-06-20 23:23:00,jack.kumar,Sales,Sales Director,LOGOUT,/data/sales/doc_1894.pdf,10.0.4.29,33,true
+2026-06-20 23:53:39,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_8989.pdf,10.0.2.18,34,true
+2026-06-21 00:01:46,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_1993.pdf,10.0.4.35,7,true
+2026-06-21 00:04:14,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_2554.pdf,10.0.3.35,44,true
+2026-06-21 01:00:40,jack.kumar,Sales,Sales Director,POLICY_CHECK,/data/sales/doc_2242.pdf,10.0.1.44,41,true
+2026-06-21 01:30:59,eve.nguyen,Sales,Account Exec,CONFIG_VIEW,/data/sales/doc_9269.pdf,10.0.3.2,32,true
+2026-06-21 01:53:49,eve.nguyen,Sales,Account Exec,POLICY_CHECK,/data/sales/doc_9888.pdf,10.0.1.26,19,true
+2026-06-21 02:37:00,eve.nguyen,Sales,Account Exec,FILE_DOWNLOAD,/data/sales/doc_7139.pdf,10.0.0.10,1948,true
+2026-06-21 07:35:52,hank.wilson,Engineering,DevOps,DB_EXPORT,/data/engineering/doc_7537.pdf,10.0.1.23,1440,true
+2026-06-21 09:53:35,liam.adams,Engineering,Architect,FILE_DOWNLOAD,/data/engineering/doc_5144.pdf,10.0.0.41,268,true
+2026-06-21 10:54:01,hank.wilson,Engineering,DevOps,DB_EXPORT,/data/engineering/doc_6543.pdf,185.220.75.99,6575,true
+2026-06-21 11:53:58,dave.jones,Engineering,Junior Dev,USB_CONNECT,/data/engineering/doc_2041.pdf,10.0.5.23,47,true
+2026-06-21 16:02:32,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_3713.xlsx,10.0.3.5,25,true
+2026-06-21 16:02:43,carol.white,HR,HR Manager,EMAIL_SEND,/data/hr/doc_7085.pdf,10.0.4.26,15,true
+2026-06-21 16:13:28,alice.chen,Engineering,Senior Dev,FILE_WRITE,/data/engineering/doc_3070.pdf,10.0.4.26,16,true
+2026-06-21 16:14:07,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_3070.pdf,10.0.0.32,17,false
+2026-06-21 16:28:06,carol.white,HR,HR Manager,EMAIL_SEND,/data/hr/doc_4497.pdf,10.0.4.3,10,true
+2026-06-21 16:35:58,iris.lee,Finance,CFO,EMAIL_SEND,/data/finance/doc_9455.xlsx,10.0.1.33,19,true
+2026-06-21 16:37:43,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_7299.pdf,10.0.2.32,12,true
+2026-06-21 17:29:17,frank.brown,IT,SysAdmin,LOGIN_SUCCESS,/data/it/doc_1619.pdf,10.0.3.11,5,true
+2026-06-21 18:00:55,dave.jones,Engineering,Junior Dev,CONFIG_CHANGE,/data/engineering/doc_7177.pdf,10.0.2.13,21,true
+2026-06-21 18:05:30,bob.martin,Finance,Accountant,FILE_READ,/data/finance/doc_9925.xlsx,10.0.3.35,25,true
+2026-06-21 18:23:14,jack.kumar,Sales,Sales Director,CONFIG_VIEW,/data/sales/doc_6808.pdf,10.0.0.39,44,true
+2026-06-21 18:53:28,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_8185.pdf,185.220.9.205,7,true
+2026-06-21 19:02:24,liam.adams,Engineering,Architect,LOGIN_FAILED,/data/engineering/doc_2638.pdf,10.0.5.41,32,false
+2026-06-21 19:11:08,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_9898.pdf,10.0.2.34,214,true
+2026-06-21 19:20:38,jack.kumar,Sales,Sales Director,DB_QUERY,/data/sales/doc_4370.pdf,10.0.4.37,18,true
+2026-06-21 19:33:48,carol.white,HR,HR Manager,LOGIN_SUCCESS,/data/hr/doc_1051.pdf,10.0.3.41,29,true
+2026-06-21 20:14:41,alice.chen,Engineering,Senior Dev,DB_QUERY,/data/engineering/doc_6143.pdf,10.0.2.7,46,true
+2026-06-21 20:19:46,frank.brown,IT,SysAdmin,EMAIL_SEND,/data/it/doc_8924.pdf,10.0.2.4,39,true
+2026-06-21 20:37:38,eve.nguyen,Sales,Account Exec,FILE_DOWNLOAD,/data/sales/doc_4629.pdf,10.0.0.11,1412,true
+2026-06-21 21:38:44,eve.nguyen,Sales,Account Exec,EMAIL_SEND,/data/sales/doc_9953.pdf,10.0.3.31,0,true
+2026-06-21 21:45:10,hank.wilson,Engineering,DevOps,OVERSEAS_LOGIN,/data/engineering/doc_2728.pdf,10.0.4.47,6,true
+2026-06-21 21:49:33,frank.brown,IT,SysAdmin,FILE_READ,/data/it/doc_5823.pdf,10.0.3.21,41,true
+2026-06-21 22:12:20,dave.jones,Engineering,Junior Dev,LOGIN_FAILED,/data/engineering/doc_9718.pdf,10.0.3.18,18,false
+2026-06-21 22:30:08,jack.kumar,Sales,Sales Director,FILE_READ,/data/sales/doc_7799.pdf,10.0.4.28,27,true
+2026-06-21 22:51:30,eve.nguyen,Sales,Account Exec,EMAIL_SEND,/data/sales/doc_5735.pdf,10.0.1.20,36,true
+2026-06-21 23:04:31,carol.white,HR,HR Manager,DB_QUERY,/data/hr/doc_9314.pdf,10.0.1.50,19,true
+2026-06-21 23:16:30,bob.martin,Finance,Accountant,FILE_READ,/data/finance/doc_4575.xlsx,10.0.4.23,34,true
+2026-06-21 23:20:46,carol.white,HR,HR Manager,TOKEN_REFRESH,/data/hr/doc_3311.pdf,10.0.1.21,40,true
+2026-06-21 23:33:18,jack.kumar,Sales,Sales Director,LOGIN_SUCCESS,/data/sales/doc_5427.pdf,10.0.5.16,18,true
+2026-06-21 23:37:53,frank.brown,IT,SysAdmin,DB_QUERY,/data/it/doc_4333.pdf,10.0.4.9,34,true
+2026-06-22 01:53:48,alice.chen,Engineering,Senior Dev,TOKEN_REFRESH,/data/engineering/doc_1337.pdf,10.0.2.13,38,true
+2026-06-22 02:07:36,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_4221.pdf,10.0.4.14,22,true
+2026-06-22 02:32:25,liam.adams,Engineering,Architect,USB_CONNECT,/data/engineering/doc_8056.pdf,10.0.1.36,8,true
+2026-06-22 02:45:45,iris.lee,Finance,CFO,LOGOUT,/data/finance/doc_8876.xlsx,10.0.2.40,38,true
+2026-06-22 02:46:57,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_7029.pdf,10.0.3.34,46,true
+2026-06-22 06:00:04,liam.adams,Engineering,Architect,AFTER_HOURS_LOGIN,/data/engineering/doc_6161.pdf,10.0.4.23,34,true
+2026-06-22 06:47:52,dave.jones,Engineering,Junior Dev,LARGE_DOWNLOAD,/data/engineering/doc_3881.pdf,10.0.5.29,3642,true
+2026-06-22 07:27:12,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_6909.pdf,91.108.86.17,594,true
+2026-06-22 09:22:09,hank.wilson,Engineering,DevOps,FILE_DOWNLOAD,/data/engineering/doc_3267.pdf,10.0.5.30,470,true
+2026-06-22 10:14:56,hank.wilson,Engineering,DevOps,USB_CONNECT,/data/engineering/doc_9458.pdf,10.0.1.41,0,true
+2026-06-22 16:53:29,frank.brown,IT,SysAdmin,LOGIN_SUCCESS,/data/it/doc_4979.pdf,10.0.1.15,48,true
+2026-06-22 16:58:21,bob.martin,Finance,Accountant,LOGOUT,/data/finance/doc_3581.xlsx,10.0.1.41,27,true
+2026-06-22 18:03:54,eve.nguyen,Sales,Account Exec,FILE_READ,/data/sales/doc_2804.pdf,10.0.3.11,22,true
+2026-06-22 19:14:53,eve.nguyen,Sales,Account Exec,POLICY_CHECK,/data/sales/doc_9943.pdf,10.0.1.10,22,true
+2026-06-22 19:23:07,grace.taylor,Legal,Counsel,EMAIL_SEND,/data/legal/doc_4643.pdf,10.0.0.16,1,true
+2026-06-22 19:35:12,eve.nguyen,Sales,Account Exec,LOGOUT,/data/sales/doc_9279.pdf,10.0.3.48,17,true
+2026-06-22 20:16:00,bob.martin,Finance,Accountant,EMAIL_SEND,/data/finance/doc_4215.xlsx,10.0.4.19,36,true
+2026-06-22 21:04:00,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_8199.pdf,10.0.5.39,43,true
+2026-06-22 21:31:44,grace.taylor,Legal,Counsel,LOGOUT,/data/legal/doc_4354.pdf,10.0.4.19,39,true
+2026-06-22 21:52:46,karen.scott,IT,Security Analyst,EMAIL_SEND,/data/it/doc_8630.pdf,10.0.5.37,34,true
+2026-06-22 22:43:38,alice.chen,Engineering,Senior Dev,EMAIL_SEND,/data/engineering/doc_8209.pdf,10.0.5.46,39,true
+2026-06-22 23:10:37,hank.wilson,Engineering,DevOps,OVERSEAS_LOGIN,/data/engineering/doc_4107.pdf,194.165.71.77,37,true
+2026-06-22 23:11:54,alice.chen,Engineering,Senior Dev,DB_QUERY,/data/engineering/doc_9662.pdf,10.0.2.6,36,true
+2026-06-22 23:14:44,hank.wilson,Engineering,DevOps,LOGIN_FAILED,/data/engineering/doc_5581.pdf,10.0.1.14,2,false
+2026-06-22 23:28:33,bob.martin,Finance,Accountant,LOGIN_SUCCESS,/data/finance/doc_5291.xlsx,10.0.4.48,1,true
+2026-06-22 23:33:31,carol.white,HR,HR Manager,DB_QUERY,/data/hr/doc_9777.pdf,10.0.4.20,38,true
+2026-06-23 00:20:44,hank.wilson,Engineering,DevOps,DB_EXPORT,/data/engineering/doc_8351.pdf,10.0.3.10,5339,true
+2026-06-23 00:58:11,eve.nguyen,Sales,Account Exec,CONFIG_VIEW,/data/sales/doc_7372.pdf,10.0.3.26,34,true
+2026-06-23 00:59:48,frank.brown,IT,SysAdmin,CONFIG_VIEW,/data/it/doc_4342.pdf,10.0.5.46,3,true
+2026-06-23 01:55:49,liam.adams,Engineering,Architect,CONFIG_CHANGE,/data/engineering/doc_7235.pdf,10.0.4.5,6,true
+2026-06-23 02:10:38,karen.scott,IT,Security Analyst,TOKEN_REFRESH,/data/it/doc_1252.pdf,10.0.2.4,8,true
+2026-06-23 02:45:59,iris.lee,Finance,CFO,DB_QUERY,/data/finance/doc_2505.xlsx,10.0.0.7,33,true
+2026-06-23 06:35:59,liam.adams,Engineering,Architect,USB_CONNECT,/data/engineering/doc_8952.pdf,10.0.0.43,2,true
